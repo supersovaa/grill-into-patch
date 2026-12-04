@@ -7,6 +7,13 @@ description: Use for a GitHub change that the user wants designed and delivered 
 
 In the ChatGPT conversation, resolve the user decisions needed for the change to the repository’s canonical source. Once they are settled, build and verify changes.patch against the latest state of the user-specified target branch.
 
+## 呼び出し経路
+
+| 大分類 | 詳細分類 |
+| --- | --- |
+| 要件 | 対話で変更要件を詰めて検証済みパッチで渡す |
+| 設計 | 対話で変更を設計して検証済みパッチで渡す |
+
 ## Target
 
 The user specifies the target repository and target branch.
